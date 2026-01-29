@@ -1,0 +1,275 @@
+body {
+    font-family: "Montserrat", sans-serif;
+    margin: 0;
+    background-color: rgb(255, 255, 255);
+}
+
+header {
+    /* display: flex; */
+    /* justify-content: space-between; */
+    /* align-items: center; */
+    
+    background-color: #3e2a8c;
+    color: white;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-wrapper {
+    max-width: 960px;
+    margin-left:auto;
+    margin-right:auto;
+}
+
+.header-text {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    padding-top:20px;
+    /* padding-right: 40px; */
+    padding-bottom: 20px;
+    padding-left: 40;
+    max-width: 960px;
+}
+
+.main-wrapper {
+    max-width: 1040px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+header h1 {
+    font-size: 25px;
+    font-weight: 500;
+}
+
+nav a {
+    margin-left: 25px;
+    text-decoration: none;
+    font-size: 14px;
+    color: rgb(255, 255, 255);
+}
+
+nav button {
+    background: none;
+    border: none;
+    padding: 0;
+    margin-left: 25px;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+#bilde {
+    background-color: #6c4effc9;
+    height: 340px;
+    position: relative;
+    
+
+}
+
+.bilde {
+    display: flex;
+    justify-content: right;
+    align-items: center;
+    height: 340px;
+
+
+    max-width: 1040px;
+    margin-left: auto;
+    margin-right: auto;
+    
+}
+
+.bilde img {
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    object-fit: cover;
+    /* margin-top: 40px; */
+    margin-right: 45px;
+    /* margin-bottom:50px; */
+    /* position: absolute; */
+    /* right: 60px; */
+    /* top: 40px; */
+    border: 6px solid white;
+}
+
+#meg {
+    padding: 60px 40px;
+    background-color: #ffffff;
+    position: relative;
+    overflow: hidden;
+    scroll-margin-top: 90px;
+
+}
+
+.circle-decoration {
+    position: absolute;
+    width: 200px;
+    height: 200px;
+    background-color: #9b8cffb7;
+    border-radius: 50%;
+    opacity: 0.7;
+}
+
+
+.first-circle {
+    right: 90px;
+    top: 130px;
+    width: 240px;
+    height: 240px;
+    opacity: 0.5;
+}
+
+.second-circle {
+    right: 40px;
+    top: 120px;
+    width: 100px;
+    height: 100px;
+    opacity: 1;
+}
+
+
+#meg h2 {
+    color: #3E2A8C;
+    font-weight: 600;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #3E2A8C;
+    padding-bottom: 7px;
+}
+
+.about p {
+    max-width: 600px;
+    line-height: 1.6;
+}
+
+#meg ul {
+    margin-top: 20px;
+    padding-left: 0;
+}
+
+#meg ul p {
+    margin: 6px 0;
+}
+
+
+#skills {
+    padding: 50px 40px;
+    background-color: #A8E6C1;
+    scroll-margin-top: 90px;
+
+}
+
+#skills h2 {
+    color: #2E7D5B;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+#skills ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+#prosjekter {
+    padding: 50px 0;
+    background-color: #ffffff;
+    scroll-margin-top: 90px;
+}
+
+#prosjekter h2 {
+    margin-left: 40px;
+    margin-bottom: 20px;
+    color: #3E2A8C;
+    font-weight: 600;
+    border-bottom: 2px solid #3E2A8C;
+    padding-bottom: 5px;
+}
+
+.prosjekter-wrapper {
+    /* background-color: #9b8cffaf; */
+    background-color: #6c4effbe;
+    margin: 0 40px;
+    padding: 40px;
+    padding-top:55px;
+    display: flex;
+    justify-content: center;
+    gap: 110px;
+    /* flex-wrap: wrap; */
+    box-shadow: 0 8px 8px rgba(0, 0, 0, 0.1);
+}
+
+.prosjekter-wrapper article {
+    width: 260px;
+    text-align: center;
+    color:white;
+}
+.prosjekter-wrapper h3{
+    font-size: 18px;
+    font-weight: 600;
+    margin: 6px 0 8px;
+}
+.prosjekter-wrapper .meta {
+    font-size: 13px;
+    opacity: 0.7;
+    text-transform:uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+}
+.prosjekter-wrapper .desc{
+    font-size: 15px;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+.prosjekter-wrapper .tools {
+    font-size: 13px;
+    opacity: 0.8;
+}
+.prosjekter-wrapper img {
+    width: 100%;
+    margin-bottom: 12px;
+    border-radius: 6px;
+
+    /* Initial state: full color */
+    filter: saturate(80%);
+    /* Optional: Add a smooth transition */
+    transition: filter 0.4s ease;
+}
+
+.prosjekter-wrapper img:hover {
+    filter: saturate(100%);
+}
+
+
+.prosjekter-wrapper p {
+    margin: 4px 0;
+    font-size: 17px;
+}
+
+footer {
+    padding: 40px;
+    background-color: #ffffff;
+}
+
+footer h2 {
+    color: #2E7D5B;
+    font-weight: bold;
+    border-bottom: 2px solid #2E7D5B;
+    padding-bottom: 5px;
+}
+
+footer p {
+    margin: 20px 0;
+}
+
+.footer-text {
+    max-width: 960px;
+    margin-left: auto;
+    margin-right:auto;
+    padding-left:80px;
+    padding-right:80px;
+
+}

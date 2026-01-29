@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="no">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="index.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cousine:ital,wght@0,400;0,700;1,400;1,700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <title>Tina Stefanyk - Portefølje</title>
+
+</head>
+
+<body>
+    <header>
+        <div class="header-wrapper">
+            <div class="header-text">
+                <h1>Tina Stefanyk</h1>
+                <nav>
+                    <button onclick="scrollTil('meg')">Om meg</button>
+                    <button onclick="scrollTil('skills')">Skills</button>
+                    <button onclick="scrollTil('prosjekter')">Prosjekter</button>
+                    <button onclick="scrollTil('kontakt')">Kontakt meg</button>
+                </nav>
+            </div>
+        </div>
+    </header>
+        <main>
+            <section id="bilde">
+                <div class="bilde">
+                    <img src="meg.png" alt="Bilde av Tina">
+                </div>
+            </section>
+        </main>
+
+        <div class="main-wrapper">
+        <section id="meg">
+            <div class="circle-decoration first-circle"></div>
+            <div class="circle-decoration second-circle"></div>
+            <h2>Om meg</h2>
+            <div class="about">
+                <p>Jeg heter Tina Stefanyk og jeg er 16 år gammel.
+                    Jeg går på Åssiden VGS. Jeg studerer programmering og webdesign.
+                    Jeg er interessert i å lage nettsider – å skrive kode og jobbe med visuelle designet.
+                    Jeg tegner også på egen hånd og bruker denne ferdigheten i designarbeidet mitt.
+                </p>
+            </div>
+            <ul>
+                <p><strong>Personlige egenskaper:</strong></p>
+                <p>Tålmodig, flitting, oppmerksom på detaljer, ansvarlig, interessert i utvikling.</p>
+            </ul>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>- HTML og CSS</li>
+                <li>- Grunnleggende Python</li>
+                <li>- Arbeid i Figma</li>
+                <li>- Arbeid i Photoshop</li>
+                <li>- Visuell design av nettsider</li>
+                <li>- Lage omslag og hjemmesider</li>
+                <li>- Sans for farger, komposijon og visuell balanse</li>
+                <li>- Tegning</li>
+            </ul>
+
+        </section>
+        <section id="prosjekter">
+            <h2>Prosjekter</h2>
+
+            <div class="prosjekter-wrapper">
+                <article>
+                    <img src="brus.png" alt="Plakat for brus">
+                    <p class="meta">Utdanningsprosjekt</p>
+                    <h3>Plakat for brus</h3>
+                    <p class="desc">Arbeid med komposisjon, farger og visuell stil.</p>
+                    <p class="tool">Verktøy: Figma / Photoshop</p>
+                </article>
+
+                <article>
+                    <img src="Film.png" alt="Filmplakat">
+                    <p class="meta">Utdanningsprosjekt</p>
+                    <h3>Filmplakat</h3>
+                    <p class="desc">Arbeid med visuelle ideer og design.</p>
+                    <p class="tool">Verktøy: Photoshop</p>
+                </article>
+            </div>
+        </section>
+
+
+        </main>
+    </div>
+
+    <footer id="kontakt">
+        <div class="footer-text">
+            <h2>Kontakt meg</h2>
+            <p><i class="fa-regular fa-envelope"></i> tinastefanyk@gmail.com</p>
+            <p><i class="fa-solid fa-phone"></i> +47 944 63 791</p>
+        </div>
+    </footer>
+</body>
+
+</html>
